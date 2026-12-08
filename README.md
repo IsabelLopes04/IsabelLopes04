@@ -68,15 +68,17 @@ Busco oportunidades para continuar aprendendo, desenvolver minhas habilidades e 
 
 ## GitHub
 
+## GitHub
+
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=IsabelLopes04&show_icons=true&theme=tokyonight" height="165" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=IsabelLopes04&layout=compact&theme=tokyonight" height="165" alt="Linguagens mais utilizadas" />
+  <img src="https://github-stats-extended.vercel.app/api?username=IsabelLopes04&show_icons=true&theme=tokyonight&locale=pt-br&hide_border=true" height="165" alt="Estatísticas do GitHub" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=IsabelLopes04&layout=compact&theme=tokyonight&locale=pt-br&hide_border=true" height="165" alt="Linguagens mais utilizadas" />
 </div>
 
 ---
 
 <div align="center">
-  <h3> Obrigada pela visita!</h3>
+  <h3>Obrigada pela visita!</h3>
   <p>Estou sempre aprendendo, criando e buscando novos desafios na tecnologia.</p>
   <a href="https://www.linkedin.com/in/isabel-lopesifsp">Vamos nos conectar!</a>
 </div>
