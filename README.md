@@ -1,5 +1,5 @@
- <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7A5AF8&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+a+Isabel+Lopes!;Estudante+de+ADS+no+IFSP;UX%2FUI+Design+%7C+Desenvolvimento+Web;Transformando+ideias+em+solu%C3%A7%C3%B5es+digitais" alt="Animação de apresentação" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7A5AF8&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+a+Isabel+Lopes!;Estudante+de+ADS+no+IFSP;Desenvolvedora+de+Software+em+Forma%C3%A7%C3%A3o;Desenvolvimento+de+Software+%7C+UX%2FUI;Transformando+conhecimento+em+solu%C3%A7%C3%B5es" alt="Animação de apresentação" />
 </div>
 
 <div align="center">
